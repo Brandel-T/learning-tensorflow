@@ -1,0 +1,120 @@
+
+Šõ„
+	/host:CPUõÀ™
+
+tf_ComputeÀ™Ü†Ü†ô„
+
+tf_Computeô„¨‚
+
+tf_Compute¨‚èä
+
+tf_Computeèä"%õÜ†convert_to_tensorHàöGP€ãó""õÜ†tf.constantHàãŠ¡GP€Å¹"-õÜ†TFE_Py_FastPathExecute_CH€Ò±ÑGP Ç°®"-õÜ†EagerExecute: VarHandleOpHÀÚ³€HP€í±)"2õÜ†EagerLocalExecute: VarHandleOpHàãŞ‚HP ”â&"0õÜ†ValidateInputTypeAndPlacementH óHP ¬O"&õÜ†EagerKernelExecuteH …’‘HPàé´"TõÜ†VarHandleOpHÀô’–HP Z$
+	long_nameVarHandleOp:VarHandleOpZ
+is_eager1",õÜ†TFE_Py_FastPathExecute_CHÀ¯Ì±IPÀ R"2õÜ†EagerExecute: AssignVariableOpH »áÁIP Ï¨"7õÜ†#EagerLocalExecute: AssignVariableOpHà©ÏÂIP Æ®"0õÜ†ValidateInputTypeAndPlacementHÀä™ÊIP ¬O"&õÜ†EagerKernelExecuteHàäÊËIPà»"cõÜ†AssignVariableOpH€¹İÍIP †”
+Z.
+	long_name!AssignVariableOp:AssignVariableOpZ
+is_eager1")õÜ†TFE_DeleteTensorHandleHÀ×’JP€ê0",õÜ†TFE_Py_FastPathExecute_CH€¿úMP š¯`"3õÜ†EagerExecute: DestroyResourceOpHà¬Š£MPÀ¯Ì"8õÜ†$EagerLocalExecute: DestroyResourceOpH Ğ¤MPÀñ¹"0õÜ†ValidateInputTypeAndPlacementHàÑ¶¬MP ÷6"&õÜ†EagerKernelExecuteH€Òç­MPÀø«"fõÜ†DestroyResourceOpH ÅÃ°MPÀÔÃZ0
+	long_name#DestroyResourceOp:DestroyResourceOpZ
+is_eager1"*õÜ†TFE_DeleteTensorHandleHÀÿÊşMP İŒ"%õÜ†convert_to_tensorH ñ¾‹OP ¹Ù"õÜ†tf.constantH€±¨–OP »¬
+",õÜ†TFE_Py_FastPathExecute_CH€ãŞ¶OPàú™,"-õÜ†EagerExecute: VarHandleOpHÀâ±ÌOPÀÁÀ"2õÜ†EagerLocalExecute: VarHandleOpHàÃ™ÍOPàÅÌ"0õÜ†ValidateInputTypeAndPlacementH€ú¦ÔOP€µ"&õÜ†EagerKernelExecuteHÀè”ÕOPàŞ²"TõÜ†VarHandleOpHà¼§×OP€ÄZ$
+	long_nameVarHandleOp:VarHandleOpZ
+is_eager1",õÜ†TFE_Py_FastPathExecute_CH èÍ„PP€šß"2õÜ†EagerExecute: AssignVariableOpHàÓ¤PP€õ²"7õÜ†#EagerLocalExecute: AssignVariableOpHà½ÕPPÀğõ"0õÜ†ValidateInputTypeAndPlacementH€¤Ü‘PPàÜ*"&õÜ†EagerKernelExecuteHÀİ±’PPÀû"cõÜ†AssignVariableOpHàó±“PPàó½Z.
+	long_name!AssignVariableOp:AssignVariableOpZ
+is_eager1")õÜ†TFE_DeleteTensorHandleH€ˆß¡PPà§",õÜ†TFE_Py_FastPathExecute_CHàµ¾ÛPPÀ´ë"3õÜ†EagerExecute: DestroyResourceOpH ÛÌçPP€»û"8õÜ†$EagerLocalExecute: DestroyResourceOpH ÅıçPPÀ¶¾"0õÜ†ValidateInputTypeAndPlacementH€°ÁìPP€µ"&õÜ†EagerKernelExecuteHÀé–íPP€Ğ†"fõÜ†DestroyResourceOpHÀòîPP€İÛZ0
+	long_name#DestroyResourceOp:DestroyResourceOpZ
+is_eager1"*õÜ†TFE_DeleteTensorHandleHàôÉúPPàÏÕ"%õÜ†convert_to_tensorHàûÄêQPàÉ§"õÜ†tf.constantH Ş¡òQP ÕÖ",õÜ†TFE_Py_FastPathExecute_CHÀÙèˆRPÀå¨"-õÜ†EagerExecute: VarHandleOpH€Áä“RPÀÚ¦"2õÜ†EagerLocalExecute: VarHandleOpHà”RP ãï"0õÜ†ValidateInputTypeAndPlacementH€šå—RPÀš"&õÜ†EagerKernelExecuteH ‘œ˜RPàºÊ"TõÜ†VarHandleOpHÀ§œ™RPàµ«Z$
+	long_nameVarHandleOp:VarHandleOpZ
+is_eager1",õÜ†TFE_Py_FastPathExecute_CHàˆ²RPÀ²ã
+"2õÜ†EagerExecute: AssignVariableOpH ¨äµRP ÌÜ"7õÜ†#EagerLocalExecute: AssignVariableOpHà÷ˆ¶RPÀï±"0õÜ†ValidateInputTypeAndPlacementH€¶Ì¸RPÀš"&õÜ†EagerKernelExecuteHÀ…ñ¸RP€º·"cõÜ†AssignVariableOpH€Š®¹RP óÛZ.
+	long_name!AssignVariableOp:AssignVariableOpZ
+is_eager1")õÜ†TFE_DeleteTensorHandleH À»ÀRPÀš",õÜ†TFE_Py_FastPathExecute_CH€òÀßRPÀ¶¾"3õÜ†EagerExecute: DestroyResourceOpHà½»ãRP ›Ÿ"8õÜ†$EagerLocalExecute: DestroyResourceOpHÀåÍãRP æ†"0õÜ†ValidateInputTypeAndPlacementH ‰…æRP "&õÜ†EagerKernelExecuteH ¾æRP€óª"eõÜ†DestroyResourceOpH ¨ÎæRP ágZ0
+	long_name#DestroyResourceOp:DestroyResourceOpZ
+is_eager1"*õÜ†TFE_DeleteTensorHandleHÀë°ìRPÀ£†"%õÜ†convert_to_tensorH ‡œ¤SPà×	"õÜ†tf.constantH ÿå¨SP€º·",õÜ†TFE_Py_FastPathExecute_CH€ù†·SPÀ™ı"-õÜ†EagerExecute: VarHandleOpH€ÿé¿SPÀ¿¸	"2õÜ†EagerLocalExecute: VarHandleOpHàÛ”ÀSPÀÕ‡	"0õÜ†ValidateInputTypeAndPlacementH °ØÃSPÀš"&õÜ†EagerKernelExecuteHà´•ÄSPàÔô"TõÜ†VarHandleOpHÀûğÄSP€±½Z$
+	long_nameVarHandleOp:VarHandleOpZ
+is_eager1",õÜ†TFE_Py_FastPathExecute_CHàûÜSPàœÅ"2õÜ†EagerExecute: AssignVariableOpHÀ¾×áSP ë¥"7õÜ†#EagerLocalExecute: AssignVariableOpHà€öáSPà›"0õÜ†ValidateInputTypeAndPlacementH  ¡åSPà§"&õÜ†EagerKernelExecuteHÀ—ØåSPÀê’"cõÜ†AssignVariableOpHÀ¶¡æSP€ü¤Z.
+	long_name!AssignVariableOp:AssignVariableOpZ
+is_eager1")õÜ†TFE_DeleteTensorHandleH ³ÙìSP ",õÜ†TFE_Py_FastPathExecute_CH€ÅÑ…TPÀ¶¾"3õÜ†EagerExecute: DestroyResourceOpH€Ò‰TP€™"8õÜ†$EagerLocalExecute: DestroyResourceOpH€Óê‰TPàËú"0õÜ†ValidateInputTypeAndPlacementH€„¨ŒTPÀš"&õÜ†EagerKernelExecuteH ÆÆŒTP€¾’"eõÜ†DestroyResourceOpH€£ñŒTP ¬OZ0
+	long_name#DestroyResourceOp:DestroyResourceOpZ
+is_eager1")õÜ†TFE_DeleteTensorHandleH …“TP€‰z"-õÜ†TFE_Py_FastPathExecute_CHÀğÔ—ĞP İ•}"1õÜ†EagerExecute: ReadVariableOpH€Æ‘¹ĞP€Ï÷"6õÜ†!EagerLocalExecute: ReadVariableOpH€¹¼ºĞPÀÁÀ"1õÜ†ValidateInputTypeAndPlacementHà±™ÃĞPàÆ["'õÜ†EagerKernelExecuteH ©ÅĞPÀ¿¸	"^õÜ†ReadVariableOpHÀğ¾ÈĞPÀê’Z*
+	long_nameReadVariableOp:ReadVariableOpZ
+is_eager1"*õÜ†TFE_DeleteTensorHandleHà–ÔĞPà§"1õÜ†EagerExecute: ReadVariableOpHàÂş×ĞPà‰"6õÜ†!EagerLocalExecute: ReadVariableOpH€…ØĞP ºè"1õÜ†ValidateInputTypeAndPlacementH€¶ÚÚĞPÀš"'õÜ†EagerKernelExecuteH øøÚĞPÀ¬€"]õÜ†ReadVariableOpHÀï¯ÛĞPÀîmZ*
+	long_nameReadVariableOp:ReadVariableOpZ
+is_eager1"*õÜ†TFE_DeleteTensorHandleHà­óİĞP "&õÜ†EagerExecute: MulH ÀÉâĞPàğ¦"+õÜ†EagerLocalExecute: MulH€èÛâĞPà»"1õÜ†ValidateInputTypeAndPlacementH€ƒÊåĞP Â"'õÜ†EagerKernelExecuteH ÎâæĞPÀÌ"=õÜ†MulHÀú±çĞPà±ĞZ
+	long_nameMul:MulZ
+is_eager1"+õÜ†TFE_DeleteTensorHandleH€é‰™ÑP ‰«"&õÜ†convert_to_tensorHàÜ±ÏÑP §¹w"-õÜ†TFE_Py_FastPathExecute_CH€ÀÖóÑPÀ×ùD"1õÜ†EagerExecute: ReadVariableOpH€øº„ÒPàÏ¿2"6õÜ†!EagerLocalExecute: ReadVariableOpHÀæ¨…ÒPÀ¹¿1"1õÜ†ValidateInputTypeAndPlacementHà“¼‹ÒP€ê0"'õÜ†EagerKernelExecuteHÀ°ŒÒPÀ¦‡*"^õÜ†ReadVariableOpH€ÒÿÒP õ˜&Z*
+	long_nameReadVariableOp:ReadVariableOpZ
+is_eager1"&õÜ†convert_to_tensorHà±àÏÒP€¼©?"-õÜ†TFE_Py_FastPathExecute_CH ğ‰ìÒP€€µ"1õÜ†EagerExecute: ReadVariableOpHà´áøÒPÀıÊ
+"6õÜ†!EagerLocalExecute: ReadVariableOpH€¬˜ùÒP€ù
+"1õÜ†ValidateInputTypeAndPlacementH€øÃşÒP Â"'õÜ†EagerKernelExecuteHà¾ŸÿÒP üÕ"^õÜ†ReadVariableOpH â¥€ÓPàš½Z*
+	long_nameReadVariableOp:ReadVariableOpZ
+is_eager1"-õÜ†TFE_Py_FastPathExecute_CH óŠ•ÓP€¡"(õÜ†EagerExecute: AddV2HÀë…›ÓPÀëÖ"-õÜ†EagerLocalExecute: AddV2HÀ ›ÓP ©¸"1õÜ†ValidateInputTypeAndPlacementH ãÓPÀš"'õÜ†EagerKernelExecuteHà²ÃÓPÀü†"CõÜ†AddV2HÀ®·ŸÓPÀŸ«Z
+	long_nameAddV2:AddV2Z
+is_eager1"*õÜ†TFE_DeleteTensorHandleH ×¥ÓP€ŸI"*õÜ†TFE_DeleteTensorHandleH€Ó¦ÓPÀš"*õÜ†TFE_DeleteTensorHandleHÀÁï¦ÓPÀ¹U"-õÜ†TFE_Py_FastPathExecute_CH ®ğÎÓPàë‡
+"&õÜ†EagerExecute: SubHÀÖäÑÓPÀ¤Ê"+õÜ†EagerLocalExecute: SubH şöÑÓPÀï±"1õÜ†ValidateInputTypeAndPlacementH€Á÷ÔÓP€µ"'õÜ†EagerKernelExecuteH€«¨ÕÓP ¨ô"=õÜ†SubH€ÊñÕÓP€İÛZ
+	long_nameSub:SubZ
+is_eager1"*õÜ†TFE_DeleteTensorHandleHààÓÙÓPÀ„="-õÜ†TFE_Py_FastPathExecute_CH èÜêÓP Úõ
+"'õÜ†EagerExecute: SqrtHÀÑíÓPàĞ™",õÜ†EagerLocalExecute: SqrtHÀÅéíÓPÀû"1õÜ†ValidateInputTypeAndPlacementH€°üğÓP€µ"'õÜ†EagerKernelExecuteHÀ´¹ñÓPà÷˜"@õÜ†SqrtHÀˆ›òÓP€İÛZ
+	long_name	Sqrt:SqrtZ
+is_eager1"*õÜ†TFE_DeleteTensorHandleHàëöÓP ¬O"YõÜ†my_functionHàêÄÀÏPà§Á…şZ
+tracing_count1Z!
+tf_function_calltraced-nonXla"1õÜ†tf.function-graph_buildingHàÀÀÀÑP€ñ €é"'õÜ†convert_to_tensorH€¿ş§P€ŸÛô"&õÜ†convert_to_tensorH€İ¢ã§P ı™	"'õÜ†convert_to_tensorH€ôŸ©P€‹õ¶"&õÜ†convert_to_tensorH ‰„Ø©PÀĞè"'õÜ†convert_to_tensorHÀäšÄ«PÀ†Î…"&õÜ†convert_to_tensorHÀñÙó«PÀæ·"'õÜ†convert_to_tensorH€çÌ¬P ô¨‚"&õÜ†convert_to_tensorHÀµØ÷¬P ›Ÿ"&õÜ†convert_to_tensorH€ˆê­P Ë˜"&õÜ†convert_to_tensorHàËáò­P ¾Ã"&õÜ†convert_to_tensorHÀ“¿‹¯P€æÕ"&õÜ†convert_to_tensorHÀæ‘Ÿ¯P ñˆ"&õÜ†convert_to_tensorH Ş‡ş°P€ïÏ"&õÜ†convert_to_tensorHàñßš²Pà¹†"&õÜ†convert_to_tensorH ¸ôÊ²Pà„î"/õÜ†TFE_Py_ExecuteCancelableH Ç×·»PÀÂ‘­‘"@õÜ†)EagerExecute: __inference_my_function_151H€´£Ç»P ô¬›‘"EõÜ†.EagerLocalExecute: __inference_my_function_151H€ˆ…È»P ë²š‘"4õÜ†EagerCopyToDeviceAndAddCacheKeyH€‘ÿÈ»P€Ä"2õÜ†ValidateInputTypeAndPlacementHÀ§öÑÊPà°Œ"(õÜ†EagerKernelExecuteH €ÆÔÊP ÷ıŒ".õÜ†KernelAndDeviceFunc::RunH ¾ØÕÊPà§ºÃ"KõÜ†FunctionRunH ½ÊËPàŠÑ
+Z
+id-8930119990172121827Z
+group_id0"+õÜ†TFE_DeleteTensorHandleHàÛ€íÍPà¹†"-õÜ†TFE_Py_FastPathExecute_CHà½¡ëÖP€¾›{"/õÜ†EagerExecute: StringFormatHàî“†×P€Ãæ"4õÜ†EagerLocalExecute: StringFormatH ’š‡×Pà÷Í"1õÜ†ValidateInputTypeAndPlacementHÀ´×PÀ„="'õÜ†EagerKernelExecuteH€Òƒ’×P€Î³"XõÜ†StringFormatH ÎÙ•×P€Äõ	Z&
+	long_nameStringFormat:StringFormatZ
+is_eager1".õÜ†TFE_Py_FastPathExecute_CHàŞûğ×Pà±ôî"+õÜ†EagerExecute: PrintV2H ÷´ş×P€¸é¯"0õÜ†EagerLocalExecute: PrintV2HÀîëş×Pà‹š¯"1õÜ†ValidateInputTypeAndPlacementHà›ÿ„ØP€µ"(õÜ†EagerKernelExecuteHÀ­Â…ØPà±§"JõÜ†PrintV2Hàâ‹‡ØP ’ª¢Z
+	long_namePrintV2:PrintV2Z
+is_eager1"+õÜ†TFE_DeleteTensorHandleHàà§äÛP€›î"&õÜ†convert_to_tensorHà¦™¼Ä	P Ç§4" õÜ†tf.constantH ‚„ÎÄ	Pà„£"+õÜ†TFE_DeleteTensorHandleHÀ“šäÄ	P€¾’" õÜ†tf.constantHà°ÁóÄ	P€âú" õÜ†tf.constantH ôÔúÄ	Pà£·" õÜ†tf.constantH€ª€ÿÄ	P€¶Ü"*õÜ†TFE_DeleteTensorHandleH€×âƒÅ	P Â"-õÜ†TFE_Py_FastPathExecute_CHÀêüÅ	PÀğ”U"0õÜ†EagerExecute: SummaryWriterHà÷·¦Å	Pà×À"5õÜ† EagerLocalExecute: SummaryWriterHà€²§Å	P€§´"1õÜ†ValidateInputTypeAndPlacementH€õÑ¯Å	PÀÏ$"'õÜ†EagerKernelExecuteH€şË°Å	Pà¿é
+"[õÜ†SummaryWriterHÀş­³Å	P€—“Z(
+	long_nameSummaryWriter:SummaryWriterZ
+is_eager1"/õÜ†TFE_Py_FastPathExecute_CHà¬ïïÅ	PÀÔÖ‚”"<õÜ†%EagerExecute: CreateSummaryFileWriterHààø‚Æ	Pà¾ƒì“"AõÜ†*EagerLocalExecute: CreateSummaryFileWriterH šÎƒÆ	P Ğ•ë“"1õÜ†ValidateInputTypeAndPlacementHàŸÏ‰Æ	P ÷6")õÜ†EagerKernelExecuteH€¶ÏŠÆ	P€§İâ“"{õÜ†CreateSummaryFileWriterHÀ—èŒÆ	P Ğİ“Z<
+	long_name/CreateSummaryFileWriter:CreateSummaryFileWriterZ
+is_eager1"+õÜ†TFE_DeleteTensorHandleH ÔÍÚPÀ–±"*õÜ†TFE_DeleteTensorHandleH€Ìæ¡ÚPÀš"*õÜ†TFE_DeleteTensorHandleH …¢ÚP "*õÜ†TFE_DeleteTensorHandleH Ã¢ÚPÀ„=".õÜ†TFE_Py_FastPathExecute_CHÀıº¿ÚP€±°­"5õÜ†EagerExecute: DestroyResourceOpHÀÔèĞÚP ³™":õÜ†$EagerLocalExecute: DestroyResourceOpH€øîÑÚPÀ›˜"1õÜ†ValidateInputTypeAndPlacementHàçÑÙÚP€ê0"(õÜ†EagerKernelExecuteHÀ˜ŞÚÚPàä"hõÜ†DestroyResourceOpHàìğÜÚP ¼ù‰Z0
+	long_name#DestroyResourceOp:DestroyResourceOpZ
+is_eager1"+õÜ†TFE_DeleteTensorHandleH€ãÖ‚ÜPÀ–±" õÜ†tf.constantH ßæ½ßP€Ëœ"*õÜ†TFE_DeleteTensorHandleH€ì¿ÓßP€ê0"-õÜ†TFE_Py_FastPathExecute_CHàÙÏèßPà€È"*õÜ†TFE_DeleteTensorHandleH Î òßP "*õÜ†TFE_DeleteTensorHandleH íéòßP "-õÜ†EagerExecute: LogicalAndH à”ôßPàÖü"2õÜ†EagerLocalExecute: LogicalAndH ´öôßP è"1õÜ†ValidateInputTypeAndPlacementH İıûßPàÜ*"'õÜ†EagerKernelExecuteH ±ßüßP€©‡"RõÜ†
+LogicalAndH€µşßP ›ŸZ"
+	long_nameLogicalAnd:LogicalAndZ
+is_eager1"&õÜ†convert_to_tensorHÀ¼Ç¢àP€Ğ†"-õÜ†TFE_Py_FastPathExecute_CHà•ù§àP€ì¸"+õÜ†EagerExecute: IdentityH Ç˜­àP€¶Ü"0õÜ†EagerLocalExecute: IdentityH ü°­àPÀæ·"1õÜ†ValidateInputTypeAndPlacementH Ğ°àPÀš"'õÜ†EagerKernelExecuteHàĞô°àPÀ÷ç"KõÜ†IdentityHÀâ·±àP ¬OZ
+	long_nameIdentity:IdentityZ
+is_eager1"-õÜ†TFE_Py_FastPathExecute_CHà†Ñ¶àPÀ÷ç"&õÜ†convert_to_tensorHà²¤ÎàP ©¸"&õÜ†convert_to_tensorH€Ï‡ØàPÀÄ×" õÜ†tf.constantH ’êİàP æ†"&õÜ†convert_to_tensorHà©ßåàPàğ¦" õÜ†tf.constantH€ÛÍéàPàæè"*õÜ†TFE_DeleteTensorHandleH ÓÈïàPÀÏ$"&õÜ†convert_to_tensorHÀ£€ôàP »¬
+" õÜ†tf.constantH€“÷àPÀÇî"*õÜ†TFE_DeleteTensorHandleH ô™ûàPÀÏ$"-õÜ†TFE_Py_ExecuteCancelableHàÍüáP€«&"/õÜ†EagerExecute: WriteSummaryH ¢À…áPàŒ""4õÜ†EagerLocalExecute: WriteSummaryH ×Ø…áPÀ¿í!"1õÜ†ValidateInputTypeAndPlacementHàÁëˆáPà§"'õÜ†EagerKernelExecuteH ‘‰áP ÿ"XõÜ†WriteSummaryH€„ŠáPÀóÁZ&
+	long_nameWriteSummary:WriteSummaryZ
+is_eager1"*õÜ†TFE_DeleteTensorHandleHÀºı©áPÀîm"*õÜ†TFE_DeleteTensorHandleHà…–«áP Â"*õÜ†TFE_DeleteTensorHandleHàïÆ«áP " õÜ†tf.constantH€Òò±áP€Ù€"*õÜ†TFE_DeleteTensorHandleH ò°¹áPÀÏ$"*õÜ†TFE_DeleteTensorHandleH€¹ŒºáPÀ¹U"*õÜ†TFE_DeleteTensorHandleHÀÙûÂáPÀ¹U"*õÜ†TFE_DeleteTensorHandleHàïûÃáP "eõ¨‚ExecutorState::ProcessHàùóóËP€ Z
+id-8930119990172121827Z
+iter_num0Z
+group_id0"võ¨‚ReadVariableOpH€ÅŒõËP€óªZ3
+	long_name&Addieren/ReadVariableOp:ReadVariableOpZ
+group_id0Z
+is_eager0"Uõ¨‚AddV2H ™Ÿ÷ËP€±½Z
+	long_nameAddieren:AddV2Z
+group_id0Z
+is_eager0"eõÀ™ExecutorState::ProcessH€ì‹ñËP ïµZ
+id-8930119990172121827Z
+iter_num0Z
+group_id0"~õÀ™ReadVariableOpH€ß¶òËPÀÂÏZ;
+	long_name.Multiplikation/ReadVariableOp_1:ReadVariableOpZ
+group_id0Z
+is_eager0"WõÀ™MulH€ú¤õËPÀØZ
+	long_nameMultiplikation:MulZ
+group_id0Z
+is_eager0"TõÀ™SubH€†ë†ÌPàûsZ
+	long_nameSubtrahieren:SubZ
+group_id0Z
+is_eager0"PõÀ™SqrtH€®®ˆÌP ¬OZ
+	long_nameWurzel:SqrtZ
+group_id0Z
+is_eager0"TõÀ™ExecutorDoneCallbackHàßşÌPÀûZ
+id-8930119990172121827Z
+group_id0"eõèäExecutorState::ProcessH€¸‚ŞËPÀà‰Z
+id-8930119990172121827Z
+iter_num0Z
+group_id0"xõèäReadVariableOpH »ÿïËP€ü¤Z5
+	long_name(Addieren/ReadVariableOp_1:ReadVariableOpZ
+group_id0Z
+is_eager0"eõô„ExecutorState::ProcessHàëÚïËPÀ±ŸZ
+id-8930119990172121827Z
+iter_num0Z
+group_id0"|õô„ReadVariableOpH€ÀíñËP Ô’Z9
+	long_name,Multiplikation/ReadVariableOp:ReadVariableOpZ
+group_id0Z
+is_eager0
